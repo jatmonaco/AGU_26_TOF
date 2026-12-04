@@ -71,27 +71,37 @@
 
 % Q&A
 \begin{frame}[standout]
-    \Huge\textsc{Thank You}
+    \begin{minipage}{0.38\linewidth}%
+        \vfill
+        \centering
+        \Huge\textsc{Thank You} \\ ~ \\
 
-    \vfill
-    
-    \LARGE\textsc{Questions? Job offers?}
-    \textsc{Email: jamo8071@colorado.edu}
+        \vfill
+        
+        \LARGE\textsc{Questions? \\ Job offers?} \\ ~ \\ 
+        \textsc{Email: \\ \large jamo8071@colorado.edu}        
+        \vfill
+    \end{minipage} %
+    \colorbox{white}{%
+    \begin{minipage}{0.58\linewidth}%
+        \textcolor{black}{\textsc{References}}
+        \printbibliography[heading=none]
+    \end{minipage}%
+    }%
 \end{frame}
 
-\begin{frame}[allowframebreaks]
-    \frametitle{References}
-    \printbibliography[heading=none]
-\end{frame}
+% \begin{frame}[allowframebreaks]
+%     \frametitle{References}
+%     \printbibliography[heading=none]
+% \end{frame}
 
 \section{Backup Slides}
-
 \include{ch5_mc/mc_basis.tex}
+\include{ch5_mc/conclusions.tex}
+\include{ch5_mc/validation.tex}
 \include{ch5_mc/population.tex}
 \include{ch5_mc/scattering.tex}
 \include{ch5_mc/investigation.tex}
-\include{ch5_mc/validation.tex}
-\include{ch5_mc/conclusions.tex}
 
 % \appendix
 % \include{backup_slides/backup_slides.tex} 
